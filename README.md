@@ -31,6 +31,7 @@ pnpm preview
 | `src/pages/` | Beranda, katalog, detail produk, 404 |
 | `src/components/` | Navbar, hero carousel, produk, pita warna, promo, kontak, footer, drawer warna |
 | `src/data/` | 3 lini produk dan 77 kode warna (sumber tunggal) |
+| `src/simulasi/` | Simulasi rumah 3D (Three.js), dimuat hanya di halaman `/simulasi` |
 | `src/lib/` | Router kecil berbasis History API dan data kontak |
 | `public/produk/` | Foto kemasan produk (WebP) |
 | `public/contoh/` | Foto contoh penerapan (Unsplash, diberi label) |
@@ -44,6 +45,7 @@ pnpm preview
 | --- | --- |
 | `/` | Beranda |
 | `/katalog` | Katalog 77 warna dengan filter dan pencarian |
+| `/simulasi` | Simulasi rumah 3D, dindingnya bisa dicat dengan 77 warna katalog |
 | `/produk/t-luc` | Detail T-LUC Wall Paint |
 | `/produk/pedia-luc` | Detail Pedia-Luc Wall Paint |
 | `/produk/dry-seal` | Detail DRY SEAL Waterproof |

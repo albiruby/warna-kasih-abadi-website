@@ -24,6 +24,7 @@ export const WA_MESSAGES = {
 export const NAV_LINKS = [
   { label: "Produk", href: "/#produk" },
   { label: "Katalog", href: "/katalog" },
+  { label: "Simulasi", href: "/simulasi" },
   { label: "Tentang", href: "/#tentang" },
   { label: "Proyek", href: "/#proyek" },
   { label: "Kontak", href: "/#kontak" },

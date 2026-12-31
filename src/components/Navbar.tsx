@@ -39,7 +39,7 @@ export default function Navbar() {
 
         <nav aria-label="Navigasi utama" className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => {
-            const active = link.href === "/katalog" && pathname === "/katalog"
+            const active = link.href === pathname
             return (
               <Link
                 key={link.href}
